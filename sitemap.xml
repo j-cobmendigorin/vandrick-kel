@@ -1,14 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
 <url>
 <loc>https://j-cobmendigorin.github.io/vandrick-kel/</loc>
-<lastmod>2026-12-19</lastmod>
+<lastmod>2026-12-20</lastmod>
+<image:image>
+<image:loc>https://j-cobmendigorin.github.io/vandrick-kel/assets/Vandrick%20Kel.png</image:loc>
+</image:image>
 </url>
 
 <url>
 <loc>https://j-cobmendigorin.github.io/vandrick-kel/about.html</loc>
-<lastmod>2026-12-19</lastmod>
+<lastmod>2026-12-20</lastmod>
+<image:image>
+<image:loc>https://j-cobmendigorin.github.io/vandrick-kel/assets/Vandrick%20Kel.png</image:loc>
+</image:image>
 </url>
 
 </urlset>
